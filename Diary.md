@@ -11,4 +11,5 @@ Klára Requirement Analysis Report
 * 10:45 - Róbert - Mættur og byrja á wireframe
 * 11:25 - Daníel - Mættur og tilbúinn í tuskið
 * 11:40 - Daníel - Hélt áfram að vinna í requirements og use cases
-* 11:56 - Róbert - Bæti wireframe í requirement analysis report
+* 11:56 - Róbert - Bæti wireframe í requirement analysis report   
+* 12:30 - Bergur - Im back
