@@ -6,3 +6,4 @@
 * Allan daginn - Daníel - Gaming
 ## 27.4.20
 * 11:25 - Róbert - Mættur á svæðið
+* 11:25 - Daníel - Mættur og tilbúinn í tuskið
