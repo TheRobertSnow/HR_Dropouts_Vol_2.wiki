@@ -1,11 +1,13 @@
 # Contents
 ### Vika 1.
 - [Mánudagur 27. apríl](#27.4.20)
-- [Mánudagur 27. apríl](#28.4.20)
+- [Þriðjudagur 28. apríl](#28.4.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
 ## 27.4.20
+Markmið dagsins:  
+Klára Requirement Analysis Report
 * 10:45 - Róbert - Mættur og byrja á wireframe
 * 11:25 - Daníel - Mættur og tilbúinn í tuskið
 * 11:40 - Daníel - Hélt áfram að vinna í requirements og use cases
