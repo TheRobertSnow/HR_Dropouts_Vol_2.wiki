@@ -14,4 +14,5 @@ Klára Requirement Analysis Report
 * 11:56 - Róbert - Bæti wireframe í requirement analysis report   
 * 12:30 - Bergur - Im back. 
 * 13:00 - Bergur - prototype interviews. 
-* 13:55 - Róbert - Laga wireframe
+* 13:55 - Róbert - Laga wireframe. 
+* 15:00 - Bergur - Fór að hjóla í sólinni  
