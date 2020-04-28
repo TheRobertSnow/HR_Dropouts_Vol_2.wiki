@@ -5,5 +5,6 @@
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
 ## 27.4.20
-* 11:25 - Róbert - Mættur á svæðið
+* 10:45 - Róbert - Mættur og byrja á wireframe
 * 11:25 - Daníel - Mættur og tilbúinn í tuskið
+* 11:56 - Róbert - Bæti wireframe í requirement analysis report
