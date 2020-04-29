@@ -28,3 +28,4 @@ Fínpússa allt i guess
 * 16:17 - Róbert - Byrja á Design Report
 * 17:56 - Róbert - Byrja á ER diagram
 * 21:50 - Róbert - Klára ER diagram
+* 10:55 - Róbert - Introduction gleymdist í Requirement Analysis svo því var bætt við og við skiluðum aftur
