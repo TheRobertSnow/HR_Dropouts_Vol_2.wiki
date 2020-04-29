@@ -2,10 +2,11 @@
 ### Vika 1.
 - [Mánudagur 27. apríl](#27.4.20)
 - [Þriðjudagur 28. apríl](#28.4.20)
+- [Miðvikudagur 29. apríl](#29.4.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
-## 27.4.20
+## 28.4.20
 Markmið dagsins:  
 Klára Requirement Analysis Report
 * 10:45 - Róbert - Mættur og byrja á wireframe
@@ -18,8 +19,12 @@ Klára Requirement Analysis Report
 * 15:00 - Bergur - Fór að hjóla í sólinni  
 
 
-## 28.4.20  
+## 29.4.20  
 Markmið dagsins:  
 Fínpússa allt i guess  
 * 12:56 - Bergur - gera precondition og postcondition sem var eftir  
-
+* 13:57 - Róbert - Fer yfir skýrslu
+* 15:52 - Róbert - Skil á Requirement Analysis Report
+* 16:17 - Róbert - Byrja á Design Report
+* 17:56 - Róbert - Byrja á ER diagram
+* 21:50 - Róbert - Klára ER diagram
