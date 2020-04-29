@@ -16,3 +16,10 @@ Klára Requirement Analysis Report
 * 13:00 - Bergur - prototype interviews. 
 * 13:55 - Róbert - Laga wireframe. 
 * 15:00 - Bergur - Fór að hjóla í sólinni  
+
+
+## 28.4.20  
+Markmið dagsins:  
+Fínpússa allt i guess  
+* 12:56 - Bergur - gera precondition og postcondition sem var eftir  
+
