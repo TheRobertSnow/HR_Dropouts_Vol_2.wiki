@@ -3,6 +3,7 @@
 - [Mánudagur 27. apríl](#27.4.20)
 - [Þriðjudagur 28. apríl](#28.4.20)
 - [Miðvikudagur 29. apríl](#29.4.20)
+- [Fimmtudagur 30. apríl](#30.4.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -29,3 +30,11 @@ Fínpússa allt i guess
 * 17:56 - Róbert - Byrja á ER diagram
 * 21:50 - Róbert - Klára ER diagram
 * 22:55 - Róbert - Introduction gleymdist í Requirement Analysis svo því var bætt við og við skiluðum aftur
+Samantekt:
+Það var klárað það sem átti eftir í Requirement Analysis Report og því skilað. Byrjað
+á Design Report.
+
+## 30.4.20
+Markmið dagsins:
+Vinna eins og hægt er á Design Report
+
