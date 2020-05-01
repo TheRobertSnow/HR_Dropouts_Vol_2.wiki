@@ -43,8 +43,16 @@ Vinna eins og hægt er á Design Report
 ## 1.5.20  
 Markmið dagsins:  
 -  
-* 12:05 - Bergur - Gera state diagram  
+* 9:37 - Róbert - Byrja á Prototypes.
+* 12:05 - Bergur - Gera state diagram
+* 13:21 - Róbert - Laga flowchart
+* 14:00 - Róbert - Laga prototypes
 * 14:06 - Bergur - gera navigation diagram  
-* 16:41 - Bergur - klárað þessi 2 diagram  
+* 15:38 - Róbert - Laga texta við class diagram
+* 16:09 - Róbert - Laga programming rules.
+* 16:41 - Bergur - klárað þessi 2 diagram 
+* 17:50 - Róbert - Yfirferð á design report. 
 * 20:12 - Bergur - var mikið að gera bara þessi 2 diagram og laga þau
+Samantekt:
+Basically kláruðum Design Report
 
