@@ -45,5 +45,6 @@ Markmið dagsins:
 -  
 * 12:05 - Bergur - Gera state diagram  
 * 14:06 - Bergur - gera navigation diagram  
-* 16:41 - Bergur - klárað þessi 2 diagram
+* 16:41 - Bergur - klárað þessi 2 diagram  
+* 20:12 - Bergur - var mikið að gera bara þessi 2 diagram og laga þau
 
