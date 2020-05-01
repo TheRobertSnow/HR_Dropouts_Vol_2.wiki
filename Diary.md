@@ -43,4 +43,6 @@ Vinna eins og hægt er á Design Report
 ## 1.5.20  
 Markmið dagsins:  
 -  
-* 12:05 -Bergur - Gera state diagram  
+* 12:05 - Bergur - Gera state diagram  
+* 14:06 - Bergur - gera navigation diagram
+
