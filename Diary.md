@@ -44,5 +44,6 @@ Vinna eins og hægt er á Design Report
 Markmið dagsins:  
 -  
 * 12:05 - Bergur - Gera state diagram  
-* 14:06 - Bergur - gera navigation diagram
+* 14:06 - Bergur - gera navigation diagram  
+* 16:41 - Bergur - klárað þessi 2 diagram
 
