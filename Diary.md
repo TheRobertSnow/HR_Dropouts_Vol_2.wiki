@@ -40,4 +40,7 @@ Markmið dagsins:
 Vinna eins og hægt er á Design Report
 * 12:34 - Róbert - Gleymdi að halda utanum hvenær hlutirnir voru gerðir en það sem ég gerði fyrir design report var Intro, ER diagram, class diagram, flowchart og programming rules.
 
-## 1.5.20
+## 1.5.20  
+Markmið dagsins:  
+-  
+* 12:05 -Bergur - Gera state diagram  
