@@ -10,7 +10,7 @@
 * Allan daginn - Daníel - Gaming
 ## 28.4.20
 Markmið dagsins:  
-Klára Requirement Analysis Report
+### Klára Requirement Analysis Report
 * 10:45 - Róbert - Mættur og byrja á wireframe
 * 11:25 - Daníel - Mættur og tilbúinn í tuskið
 * 11:40 - Daníel - Hélt áfram að vinna í requirements og use cases
@@ -22,7 +22,7 @@ Klára Requirement Analysis Report
 
 
 ## 29.4.20  
-Markmið dagsins:  
+### Markmið dagsins:  
 Fínpússa allt i guess  
 * 12:56 - Bergur - gera precondition og postcondition sem var eftir  
 * 13:57 - Róbert - Fer yfir skýrslu
@@ -31,18 +31,18 @@ Fínpússa allt i guess
 * 17:56 - Róbert - Byrja á ER diagram
 * 21:50 - Róbert - Klára ER diagram
 * 22:55 - Róbert - Introduction gleymdist í Requirement Analysis svo því var bætt við og við skiluðum aftur
-Samantekt:
+### Samantekt:
 Það var klárað það sem átti eftir í Requirement Analysis Report og því skilað. Byrjað
 á Design Report.
 
 ## 30.4.20
-Markmið dagsins:
+### Markmið dagsins:
 Vinna eins og hægt er á Design Report
 * 12:34 - Róbert - Gleymdi að halda utanum hvenær hlutirnir voru gerðir en það sem ég gerði fyrir design report var Intro, ER diagram, class diagram, flowchart og programming rules.
 
 ## 1.5.20  
-Markmið dagsins:  
--  
+### Markmið dagsins:  
+-  Klára Design Report
 * 9:37 - Róbert - Byrja á Prototypes.
 * 12:05 - Bergur - Gera state diagram
 * 13:21 - Róbert - Laga flowchart
@@ -52,7 +52,7 @@ Markmið dagsins:
 * 16:09 - Róbert - Laga programming rules.
 * 16:41 - Bergur - klárað þessi 2 diagram 
 * 17:50 - Róbert - Yfirferð á design report. 
-* 20:12 - Bergur - var mikið að gera bara þessi 2 diagram og laga þau
-Samantekt:
+* 20:12 - Bergur - var mikið að gera bara þessi 2 diagram og laga þau  
+### Samantekt:  
 Basically kláruðum Design Report
 
