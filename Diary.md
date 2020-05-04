@@ -5,6 +5,8 @@
 - [Miðvikudagur 29. apríl](#29.4.20)
 - [Fimmtudagur 30. apríl](#30.4.20)
 - [Föstudagur 1. maí](#1.5.20)
+### Vika 2.
+- [Mánudagur 4. maí](#4.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -56,3 +58,7 @@ Vinna eins og hægt er á Design Report
 ### Samantekt:  
 Basically kláruðum Design Report
 
+## 4.5.20
+### Markmið dagsins:
+Koma upp structure á verkefni og bæta við basic gögnum sem vefsíðan þarf.
+* 11:00 - Róbert - Byrja á uppsetningu á verkefni.
