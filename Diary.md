@@ -61,4 +61,13 @@ Basically kláruðum Design Report
 ## 4.5.20
 ### Markmið dagsins:
 Koma upp structure á verkefni og bæta við basic gögnum sem vefsíðan þarf.
-* 11:00 - Róbert - Byrja á uppsetningu á verkefni.
+* 11:00 - Róbert - Byrja á uppsetningu á verkefni.  
+## 6.5.20  
+### Marmkmið dagsins:  
+gera shit  
+* 10:00 - Bergur - vaknaður  
+* 12:05 - Bergur - Loksins virkaði að runna þetta shit 
+         -Geri eh sem robbi segir mér
+
+
+
