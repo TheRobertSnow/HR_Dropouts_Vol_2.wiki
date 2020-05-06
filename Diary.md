@@ -70,6 +70,7 @@ gera shit
 * 10:00 - Daníel - Vaknaður og mættur á Discord
 * 10:00 - Bergur - Vaknaður  
 * 11:05 - Daníel - Byrjaður á looki á product catalog og vinna í looki á body
+* 12:00 - Bergur - Vinna í tengingu við database og basic uppsetningu
 * 12:05 - Bergur - Loksins virkaði að runna þetta shit 
          -Geri eh sem robbi segir mér
 
