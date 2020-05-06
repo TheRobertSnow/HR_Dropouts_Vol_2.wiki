@@ -74,7 +74,10 @@ gera shit
 * 11:05 - Daníel - Byrjaður á looki á product catalog og vinna í looki á body
 * 12:00 - Bergur - Vinna í tengingu við database og basic uppsetningu
 * 12:05 - Bergur - Loksins virkaði að runna þetta shit 
-         -Geri eh sem robbi segir mér
+* 13:59 - Daníel - Kláraði look á product catalog i bili
+* 14:00 - Daníel - Byrja á looki á hverju product fyrir sig
+* 16:03 - Daníel - Kláraði look a hverju product fyrir sig i bili
+
 
 
 
