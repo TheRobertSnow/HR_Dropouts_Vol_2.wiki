@@ -51,9 +51,11 @@ Vinna eins og hægt er á Design Report
 * 14:00 - Róbert - Laga prototypes
 * 14:06 - Bergur - gera navigation diagram  
 * 15:38 - Róbert - Laga texta við class diagram
+* 16:00 - Daníel - Byrja á User Testing
 * 16:09 - Róbert - Laga programming rules.
 * 16:41 - Bergur - klárað þessi 2 diagram 
 * 17:50 - Róbert - Yfirferð á design report. 
+* 20:05 - Daníel - Kláraði User testing.
 * 20:12 - Bergur - var mikið að gera bara þessi 2 diagram og laga þau  
 ### Samantekt:  
 Basically kláruðum Design Report
@@ -65,7 +67,9 @@ Koma upp structure á verkefni og bæta við basic gögnum sem vefsíðan þarf.
 ## 6.5.20  
 ### Marmkmið dagsins:  
 gera shit  
-* 10:00 - Bergur - vaknaður  
+* 10:00 - Daníel - Vaknaður og mættur á Discord
+* 10:00 - Bergur - Vaknaður  
+* 11:05 - Daníel - Byrjaður á looki á product catalog og vinna í looki á body
 * 12:05 - Bergur - Loksins virkaði að runna þetta shit 
          -Geri eh sem robbi segir mér
 
