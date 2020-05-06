@@ -30,8 +30,10 @@ Fínpússa allt i guess
 * 13:57 - Róbert - Fer yfir skýrslu
 * 15:52 - Róbert - Skil á Requirement Analysis Report
 * 16:17 - Róbert - Byrja á Design Report
+* 17:04 - Daníel - Klára að fínpússa Use Cases
 * 17:56 - Róbert - Byrja á ER diagram
 * 21:50 - Róbert - Klára ER diagram
+* 22:00 - Daníel - Kláraði requirements og use cases
 * 22:55 - Róbert - Introduction gleymdist í Requirement Analysis svo því var bætt við og við skiluðum aftur
 ### Samantekt:
 Það var klárað það sem átti eftir í Requirement Analysis Report og því skilað. Byrjað
