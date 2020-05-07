@@ -93,6 +93,7 @@ gera shit
 * 14:59 - Daníel - Laga til aðeins databaseið okkar, breyta nokkrum hlutum i lista og svoleiðis
 * 16:40 - Daníel - Database lagað 97%
 * 16:50 - Daníel - Breyta looki á heimasiðu og product page i samræmi við database uppfærslur
+* 17:57 - Róbert - Fer í að bæta við myndum fyrir products
 * 19:00 - Daníel - Logging off for today, see you tmrw 👍 
 
 
