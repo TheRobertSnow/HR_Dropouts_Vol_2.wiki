@@ -88,6 +88,7 @@ gera shit
 * 11:40 - Daníel - Vaknaður og mættur á Discord  
 * 12:10 - Bergur - gera sql skipanir til að populatea gagnagrunninn og svo function sem inserta og updatea og það 
 * 12:15 - Daníel - Gera dummy data i sql table fyrir products 
+* 13:00 - Daníel - Gera dummy data í öll sql tablein okkar
 
 
 
