@@ -80,7 +80,13 @@ gera shit
 * 14:00 - Daníel - Byrja á looki á hverju product fyrir sig
 * 14:01 - Bý til form fyrir add product.
 * 16:03 - Daníel - Kláraði look a hverju product fyrir sig i bili
-* 22:10 - Beturbæti uppsetningu á gagnagrunn.
+* 22:10 - Róbert - Betrumbætti uppsetningu á gagnagrunn.
+
+## 7.5.20  
+### Marmkmið dagsins:  
+gera shit 
+* 11:40 - Daníel - Vaknaður og mættur á Discord
+
 
 
 
