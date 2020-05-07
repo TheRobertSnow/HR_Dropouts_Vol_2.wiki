@@ -91,6 +91,9 @@ gera shit
 * 13:00 - Daníel - Gera dummy data í öll sql tablein okkar
 * 13:00 - Róbert - Almenn vinnsla á framsetningu gagna
 * 14:59 - Daníel - Laga til aðeins databaseið okkar, breyta nokkrum hlutum i lista og svoleiðis
+* 16:40 - Daníel - Database lagað 97%
+* 16:50 - Daníel - Breyta looki á heimasiðu og product page i samræmi við database uppfærslur
+* 19:00 - Daníel - Logging off for today, see you tmrw 👍 
 
 
 
