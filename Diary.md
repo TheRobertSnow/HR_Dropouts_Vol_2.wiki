@@ -85,7 +85,9 @@ gera shit
 ## 7.5.20  
 ### Marmkmið dagsins:  
 gera shit 
-* 11:40 - Daníel - Vaknaður og mættur á Discord
+* 11:40 - Daníel - Vaknaður og mættur á Discord  
+* 12:10 - Bergur - gera sql skipanir til að populatea gagnagrunninn og svo function sem inserta og updatea og það  
+
 
 
 
