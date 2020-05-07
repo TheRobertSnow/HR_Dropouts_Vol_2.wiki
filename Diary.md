@@ -69,14 +69,18 @@ Koma upp structure á verkefni og bæta við basic gögnum sem vefsíðan þarf.
 ## 6.5.20  
 ### Marmkmið dagsins:  
 gera shit  
+* 9:28 - Róbert - Held Áfram með að vinna á html files.
 * 10:00 - Daníel - Vaknaður og mættur á Discord
 * 10:00 - Bergur - Vaknaður  
+* 10:59 - Róbert - Bæti við dummy gögnum.
 * 11:05 - Daníel - Byrjaður á looki á product catalog og vinna í looki á body
 * 12:00 - Bergur - Vinna í tengingu við database og basic uppsetningu
 * 12:05 - Bergur - Loksins virkaði að runna þetta shit 
 * 13:59 - Daníel - Kláraði look á product catalog i bili
 * 14:00 - Daníel - Byrja á looki á hverju product fyrir sig
+* 14:01 - Bý til form fyrir add product.
 * 16:03 - Daníel - Kláraði look a hverju product fyrir sig i bili
+* 22:10 - Beturbæti uppsetningu á gagnagrunn.
 
 
 
