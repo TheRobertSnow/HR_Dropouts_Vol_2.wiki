@@ -109,7 +109,8 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 10:26 - Daníel - Mættur á fætur og byrjaður á tengingu milli database og heimasiðu og product siðu
 * 10:28 - Róbert - Kláraði virkni til að eyða vörum og byrja á virkni til að uppfæra vörur
 * 11:43 - Róbert - Bý til virkni fyrir uppfærslur á vörum og byrja að fínpússa
-* 11:44 - Bergur - UserCreateForm
+* 11:44 - Bergur - UserCreateForm  
+* 13:51 - Bergur - Sigraði(með hjálp robba)  
 
 
 
