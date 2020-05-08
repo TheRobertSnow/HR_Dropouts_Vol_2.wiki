@@ -104,6 +104,7 @@ gera shit
 ### Markmið dagsins:
 Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 9:06 - Róbert - The early bird catches the worm.
+* 9:07 - Róbert - Byrja að vinna á login virkni
 
 
 
