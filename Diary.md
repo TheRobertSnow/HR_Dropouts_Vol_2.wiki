@@ -7,6 +7,10 @@
 - [Föstudagur 1. maí](#1.5.20)
 ### Vika 2.
 - [Mánudagur 4. maí](#4.5.20)
+- [Þriðjudagur 5. maí](#5.5.20)
+- [Miðvikudagur 6. maí](#6.5.20)
+- [Fimmtudagur 7. maí](#7.5.20)
+- [Föstudagur 8. maí](#8.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -95,6 +99,11 @@ gera shit
 * 16:50 - Daníel - Breyta looki á heimasiðu og product page i samræmi við database uppfærslur
 * 17:57 - Róbert - Fer í að bæta við myndum fyrir products
 * 19:00 - Daníel - Logging off for today, see you tmrw 👍 
+
+## 8.5.20
+### Markmið dagsins:
+Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
+* 9:06 - Róbert - The early bird catches the worm.
 
 
 
