@@ -116,6 +116,6 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 14:00 - Daníel - Halda áfram vinnu í reviews
 * 14:24 - Róbert - Fer að beturumbæta create_product form
 * 19:50 - Daníel - Fer að bæta look á product page
+* 21:23 - Róbert - Fer að bæta við search filter functionality
 * 21:30 - Daníel - Look klárað í bili 
-
 
