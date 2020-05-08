@@ -107,6 +107,7 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 9:07 - Róbert - Byrja að vinna á virkni fyrir að senda upplýsingar á server
 * 10:08 - Róbert - Klára virkni til að bæta við vörum, byrja á virkni til að eyða vörum
 * 10:26 - Daníel - Mættur á fætur og byrjaður á tengingu milli database og heimasiðu og product siðu
+* 10:28 - Róbert - Kláraði virkni til að eyða vörum og byrja á virkni til að uppfæra vörur
 * 11:43 - Róbert - Bý til virkni fyrir uppfærslur á vörum og byrja að fínpússa
 
 
