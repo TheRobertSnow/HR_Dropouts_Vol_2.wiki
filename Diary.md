@@ -114,6 +114,7 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 13:51 - Bergur - Sigraði(með hjálp robba)  
 * 13:55 - Daníel - Bæta við reviewTitle og datetime i reviews töfluna með migration
 * 14:00 - Daníel - Halda áfram vinnu í reviews
+* 14:24 - Róbert - Fer að beturumbæta create_product form
 
 
 
