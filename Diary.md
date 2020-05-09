@@ -11,6 +11,7 @@
 - [Miðvikudagur 6. maí](#6.5.20)
 - [Fimmtudagur 7. maí](#7.5.20)
 - [Föstudagur 8. maí](#8.5.20)
+- [Laugardagur 9. maí](#8.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
