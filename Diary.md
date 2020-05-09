@@ -11,7 +11,7 @@
 - [Miðvikudagur 6. maí](#6.5.20)
 - [Fimmtudagur 7. maí](#7.5.20)
 - [Föstudagur 8. maí](#8.5.20)
-- [Laugardagur 9. maí](##9.5.20)
+- [Laugardagur 9. maí](#9.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -120,7 +120,7 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 * 21:23 - Róbert - Fer að bæta við search filter functionality
 * 21:30 - Daníel - Look klárað í bili 
 
-## 9.5.20
+# 9.5.20
 ### Markmið dagsins:
 Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 8:57 - Róbert - Byrja að vinna á login/register/logout
