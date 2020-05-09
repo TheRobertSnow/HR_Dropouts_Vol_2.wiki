@@ -123,3 +123,4 @@ Klára virkni að byrta allar upplýsingar og fá login virkni á síðuna.
 ### Markmið dagsins:
 Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 8:57 - Róbert - Byrja að vinna á login/register/logout
+* 10:11 - Róbert - Klára login/register/logout og er nú farinn í sturtu. Þér er velkomið að koma með :stuck_out_tongue_winking_eye::sweat_drops:
