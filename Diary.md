@@ -130,4 +130,5 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 
 ## 10.5.20
 * 10:09 - Róbert - Reyni að fá review form til að virka  
+* 11:27 - Róbert - Byrja á searchbar þar sem það virkar ekki með þetta drasl jquery  
 * 12:17 - Bergur - Reyna við styling á logo í navbar  
