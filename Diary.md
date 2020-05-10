@@ -129,4 +129,5 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 11:15 - Róbert - Fer í að búa til profile fyrir users
 
 ## 10.5.20
-* 10:09 - Róbert - Reyni að fá review form til að virka
+* 10:09 - Róbert - Reyni að fá review form til að virka  
+* 12:17 - Bergur - Reyna við styling á logo í navbar  
