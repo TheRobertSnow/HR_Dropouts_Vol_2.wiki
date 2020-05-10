@@ -133,3 +133,4 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 11:27 - Róbert - Byrja á searchbar þar sem það virkar ekki með þetta drasl jquery  
 * 12:17 - Bergur - Reyna við styling á logo í navbar  
 * 12:25 - Daníel - Laga logo i navbar
+* 16:55 - Róbert - Byrja á filter fyrir search
