@@ -12,6 +12,7 @@
 - [Fimmtudagur 7. maí](#7.5.20)
 - [Föstudagur 8. maí](#8.5.20)
 - [Laugardagur 9. maí](#9.5.20)
+- [Sunnudagur 10. maí](#10.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -126,3 +127,6 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 8:57 - Róbert - Byrja að vinna á login/register/logout
 * 10:11 - Róbert - Klára login/register/logout og er nú farinn í sturtu. Þér er velkomið að koma með :stuck_out_tongue_winking_eye::sweat_drops:
 * 11:15 - Róbert - Fer í að búa til profile fyrir users
+
+## 10.5.20
+* 10:09 - Róbert - Reyni að fá review form til að virka
