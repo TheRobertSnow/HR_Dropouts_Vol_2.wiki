@@ -134,3 +134,8 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 * 12:17 - Bergur - Reyna við styling á logo í navbar  
 * 12:25 - Daníel - Laga logo i navbar
 * 16:55 - Róbert - Byrja á filter fyrir search
+
+## 11.5.20
+### Markmið dagsins:
+Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout 
+* 10:44 - Róbert - Vaknaður hress og kátur, tilbúinn í að klára filters fyrir search
