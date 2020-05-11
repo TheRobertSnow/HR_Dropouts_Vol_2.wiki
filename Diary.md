@@ -148,4 +148,4 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 * 12:55 - Róbert - Búinn með search filter, fer næst í search history
 * 13:42 - Bergur - ætla bara lika í history   
 * 16:00 - Daníel - Look á cart
-
+* 18:30 - Róbert - Bailaði á search history, fór og bætti við recently viewed á síðuna og lét gagnagrunnin vista síðast skoðaða hlut.
