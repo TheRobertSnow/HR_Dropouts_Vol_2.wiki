@@ -143,3 +143,5 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 * 11:29 - Daníel - Halda áfram í cart  
 * 12:01 - Bergur - Svona error kall ef þú gerir of einfallt password 
 * 12:10 - Bergur - Byrja á user profile   
+* 12:24 - Bergur - Robert var búinn að gera eh þar 
+* 12:24 - Bergur - Laga pinu bögg í search  
