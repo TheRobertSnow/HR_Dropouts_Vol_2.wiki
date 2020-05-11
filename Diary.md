@@ -147,3 +147,5 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 * 12:24 - Bergur - Laga pinu bögg í search 
 * 12:55 - Róbert - Búinn með search filter, fer næst í search history
 * 13:42 - Bergur - ætla bara lika í history   
+* 16:00 - Daníel - Look á cart
+
