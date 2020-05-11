@@ -140,4 +140,5 @@ Fá Login og register til að virka, svo kanski gera eitthvað aðeins auka
 ### Markmið dagsins:
 Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout 
 * 10:44 - Róbert - Vaknaður hress og kátur, tilbúinn í að klára filters fyrir search
-* 11:29 - Daníel - Halda áfram í cart
+* 11:29 - Daníel - Halda áfram í cart  
+* 12:01 - Bergur - Svona error kall ef þú gerir of einfallt password  
