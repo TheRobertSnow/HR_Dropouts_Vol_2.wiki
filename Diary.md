@@ -145,4 +145,5 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 * 12:10 - Bergur - Byrja á user profile   
 * 12:24 - Bergur - Robert var búinn að gera eh þar 
 * 12:24 - Bergur - Laga pinu bögg í search 
-* 12:55 - Róbert - Búinn með search filter, fer næst í search history 
+* 12:55 - Róbert - Búinn með search filter, fer næst í search history
+* 13:42 - Bergur - ætla bara lika í history   
