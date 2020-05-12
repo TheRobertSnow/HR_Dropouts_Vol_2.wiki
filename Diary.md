@@ -153,6 +153,6 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 ## 12.5.20  
 ### Markmið dagsins:  
 bæta inn category  
-* 11:eh - Bergur - Search history orðið til og allt virkar þar
-* 12:02 - Bergur - product category  
+* 11:eh - Bergur, Róbert - Search history orðið til og allt virkar þar
+* 12:02 - Bergur, Róbert - product category  
  
