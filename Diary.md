@@ -149,3 +149,10 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 * 13:42 - Bergur - ætla bara lika í history   
 * 16:00 - Daníel - Look á cart
 * 18:30 - Róbert - Bailaði á search history, fór og bætti við recently viewed á síðuna og lét gagnagrunnin vista síðast skoðaða hlut.
+ 
+## 12.5.20  
+### Markmið dagsins:  
+bæta inn category  
+* 11:eh - Bergur - Search history orðið til og allt virkar þar
+* 12:02 - Bergur - product category  
+ 
