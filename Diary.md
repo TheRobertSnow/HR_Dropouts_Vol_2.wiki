@@ -13,6 +13,9 @@
 - [Föstudagur 8. maí](#8.5.20)
 - [Laugardagur 9. maí](#9.5.20)
 - [Sunnudagur 10. maí](#10.5.20)
+### Vika 3.
+- [Mánudagur 4. maí](#11.5.20)
+- [Þriðjudagur 5. maí](#12.5.20)
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
@@ -152,7 +155,7 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
  
 ## 12.5.20  
 ### Markmið dagsins:  
-bæta inn category  
+bæta inn category og klára checkout ferlið
 * 11:eh - Bergur, Róbert - Search history orðið til og allt virkar þar
 * 12:02 - Bergur, Róbert - product category  
 * 14:eh - Bergur - eh css dæmi 
