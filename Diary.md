@@ -155,5 +155,5 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 bæta inn category  
 * 11:eh - Bergur, Róbert - Search history orðið til og allt virkar þar
 * 12:02 - Bergur, Róbert - product category  
-* 14:eh - Bergur, eh css dæmi 
- 
+* 14:eh - Bergur - eh css dæmi 
+* 17:07 - Róbert - Búinn að setja upp category í gagnagrunn og búinn að setja upp form, vantar bara virkni
