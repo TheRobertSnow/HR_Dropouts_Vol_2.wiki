@@ -170,3 +170,4 @@ Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á
 * 10:31 - Róbert - Ready to roll!
 * 10:31 - Róbert - Byrja á að bæta við category nav  
 * 10:55 - Bergur - animation i navbar  
+* 12:11 - Róbert - Bailaði á category nav af því að það er vesen, fer í að gera footer
