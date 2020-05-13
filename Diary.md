@@ -168,4 +168,5 @@ bæta inn category og klára checkout ferlið
 ### Markmið dagsins:
 Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á síðunni
 * 10:31 - Róbert - Ready to roll!
-* 10:31 - Róbert - Byrja á að bæta við category nav
+* 10:31 - Róbert - Byrja á að bæta við category nav  
+* 10:55 - Bergur - animation i navbar  
