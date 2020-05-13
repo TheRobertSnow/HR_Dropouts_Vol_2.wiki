@@ -14,8 +14,9 @@
 - [Laugardagur 9. maí](#9.5.20)
 - [Sunnudagur 10. maí](#10.5.20)
 ### Vika 3.
-- [Mánudagur 4. maí](#11.5.20)
-- [Þriðjudagur 5. maí](#12.5.20)
+- [Mánudagur 11. maí](#11.5.20)
+- [Þriðjudagur 12. maí](#12.5.20)
+- [Miðvikudagur 13. maí](#13.5.20) 
 ## 27.4.20
 * 13:15 - Róbert & Bergur - Begin working on Requirement Analysis
 * Allan daginn - Daníel - Gaming
