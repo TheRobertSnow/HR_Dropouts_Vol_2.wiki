@@ -163,3 +163,9 @@ bæta inn category og klára checkout ferlið
 * 14:30 - Daníel - Byrja á checkout skrefum
 * 17:07 - Róbert - Búinn að setja upp category í gagnagrunn og búinn að setja upp form, vantar bara virkni
 * 19:00 - Daníel - Checkout skref nánast ready, bara eftir að bæta virkni og skráningu i database
+
+## 13.5.20
+### Markmið dagsins:
+Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á síðunni
+* 10:31 - Róbert - Ready to roll!
+* 10:31 - Róbert - Byrja á að bæta við category nav
