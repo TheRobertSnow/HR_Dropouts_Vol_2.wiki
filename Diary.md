@@ -158,5 +158,8 @@ Klára filtera og virkni fyrir searchbar, cart og klára form fyrir checkout
 bæta inn category og klára checkout ferlið
 * 11:eh - Bergur, Róbert - Search history orðið til og allt virkar þar
 * 12:02 - Bergur, Róbert - product category  
+* 12:30 - Daníel - css fyrir search history
 * 14:eh - Bergur - eh css dæmi 
+* 14:30 - Daníel - Byrja á checkout skrefum
 * 17:07 - Róbert - Búinn að setja upp category í gagnagrunn og búinn að setja upp form, vantar bara virkni
+* 19:00 - Daníel - Checkout skref nánast ready, bara eftir að bæta virkni og skráningu i database
