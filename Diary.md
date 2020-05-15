@@ -179,4 +179,5 @@ Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á
 ### Markmið dagsins:
 Fínpússa útlit síðurnnar og skila.
 8:30 - Róbert - Vaknaður ferskur og til í þetta
+10:14 - Daníel - Klára að adda Total price á allar checkout siðurnar, gera shipping og order confirmation
 11:10 - Róbert - Byrja að vinna á kynningu
