@@ -175,7 +175,7 @@ Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á
 * 12:11 - Róbert - Bailaði á category nav af því að það er vesen, fer í að gera footer  
 * 15:08 - Bergur - helling af eh css
 
-## 14.5.20
+## 15.5.20
 ### Markmið dagsins:
 Fínpússa útlit síðurnnar og skila.
 * 8:30 - Róbert - Vaknaður ferskur og til í þetta
