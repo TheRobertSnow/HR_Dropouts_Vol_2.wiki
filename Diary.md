@@ -182,5 +182,7 @@ Fínpússa útlit síðurnnar og skila.
 * 10:14 - Daníel - Klára að adda Total price á allar checkout siðurnar, gera shipping og order confirmation
 * 11:10 - Róbert - Byrja að vinna á kynningu
 * 13:17 - Róbert - Bæti við first og last name í profile
+* 14:00 - Daníel - Gera Order_history og allt sem tengist því
+* 17:35 - Daníel - Alles klar, website do be looking kinda sexy doe
 ###Samantekt:
 Klaruðum þetta baby!
