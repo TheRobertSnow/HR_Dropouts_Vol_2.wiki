@@ -182,3 +182,5 @@ Fínpússa útlit síðurnnar og skila.
 * 10:14 - Daníel - Klára að adda Total price á allar checkout siðurnar, gera shipping og order confirmation
 * 11:10 - Róbert - Byrja að vinna á kynningu
 * 13:17 - Róbert - Bæti við first og last name í profile
+###Samantekt:
+Klaruðum þetta baby!
