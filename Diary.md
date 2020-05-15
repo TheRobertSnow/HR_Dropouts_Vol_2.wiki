@@ -179,3 +179,4 @@ Klára checkout þar sem það kláraðist ekki í gær og fínpússa lookið á
 ### Markmið dagsins:
 Fínpússa útlit síðurnnar og skila.
 8:30 - Róbert - Vaknaður ferskur og til í þetta
+11:10 - Róbert - Byrja að vinna á kynningu
